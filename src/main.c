@@ -3,7 +3,7 @@
 #include <string.h>
 
 #define PROGRAM_NAME    "neo-softwareupdate"
-#define VERSION         "1.0.0"
+#define VERSION         "1.1.0"
 
 static void print_usage(const char *prog)
 {
